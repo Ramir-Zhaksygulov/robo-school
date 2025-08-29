@@ -1,0 +1,126 @@
+.trainer-modal {
+  all: unset;
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  padding: 20px;
+}
+
+.trainer-modal[open] {
+  display: flex;
+}
+
+.trainer-modal__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.trainer-modal__content {
+  position: relative;
+  background-color: #fff;
+  border-radius: 20px;
+  max-width: 940px;
+  width: 100%;
+  height: 506px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  z-index: 1;
+  animation: modalFade 0.3s ease;
+  font-family: var(--font-main, Jost);
+  line-height: 1.6;
+}
+
+@keyframes modalFade {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.trainer-modal__close {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: rgba(20, 16, 36, 0.7);
+}
+
+.trainer-modal__close-x {
+  display: none;
+}
+
+.trainer-modal__header {
+  display: flex;
+  gap: 40px;
+}
+
+.trainer-modal__img {
+  width: 160px;
+  height: 222px;
+  border-radius: 20px;
+}
+
+.trainer-modal__name {
+  font-size: clamp(1rem, 0.8786rem + 0.5178vw, 1.5rem);
+  font-weight: 600;
+  color: var(--main-color, #141024);
+}
+
+.trainer-modal__proffesion {
+  font-size: clamp(0.75rem, 0.659rem + 0.3883vw, 1.125rem);
+  color: rgba(20, 16, 36, 0.7);
+  padding-block: 10px;
+}
+
+.trainer-modal__socials {
+  display: flex;
+  gap: 10px;
+}
+
+.trainer-modal__tabs {
+  display: flex;
+  justify-content: space-between;
+  gap: 180px;
+  border-bottom: 1px solid rgba(20, 16, 36, 0.11);
+}
+
+.trainer-modal__tab {
+  border: none;
+  font-size: clamp(1rem, 0.9393rem + 0.2589vw, 1.25rem);
+  background: transparent;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.trainer-modal__tab.active,
+.trainer-modal__tab:hover {
+  color: var(--accent-color, #d52027);
+  border-bottom: 1px solid var(--accent-color, #d52027);
+}
+
+.trainer-modal__tab-content {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding-right: 10px;
+  font-size: clamp(0.875rem, 0.784rem + 0.3883vw, 1.25rem);
+}
+
+.hidden {
+  display: none !important;
+}

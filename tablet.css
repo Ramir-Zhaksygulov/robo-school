@@ -1,0 +1,117 @@
+/* Адаптив под планшет от 768 до 1024*/
+@media (max-width: 1024px) {
+  .page {
+    margin: 0;
+  }
+
+  .header {
+    padding-inline: 40px;
+    align-items: normal;
+  }
+
+  .logo img {
+    max-width: 182px;
+    max-height: 38.5px;
+  }
+
+  .header__menu {
+    font-size: 17px;
+  }
+
+  .phone {
+    font-size: 20px;
+  }
+
+  .hero__content {
+    padding: 80px 0 0 80px;
+  }
+
+  .button {
+    padding: 15px 27px;
+  }
+
+  .image {
+    padding: 0 80px 0 0;
+  }
+
+  .image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .school__info {
+    margin: 40px 80px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .after__cours {
+    padding: 40px 80px;
+  }
+
+  .after__cours__header {
+    padding: 0 0 30px;
+  }
+
+  .trainers {
+    max-inline-size: 1024px;
+    padding: 40px 10px 40px 80px;
+  }
+
+  .trainers__header {
+    padding-bottom: 30px;
+  }
+
+  .trainers__controls {
+    margin-top: 40px;
+    display: flex;
+    gap: 172px;
+  }
+
+  .tariffs {
+    padding: 40px 80px 60px;
+  }
+
+  .tariffs__title {
+    padding-bottom: 30px;
+  }
+
+  .tariff__button {
+    margin: 0 20px;
+  }
+
+  .signup {
+    padding-inline: 80px;
+  }
+
+  .signup::before {
+    content: "%%%%%%%%";
+    font-size: 139px;
+  }
+
+  .signup__content {
+    padding-block: 127px;
+  }
+
+  .form {
+    padding-block: 57px;
+  }
+
+  .form__input {
+    padding: 10px 20px;
+  }
+
+  .form__button {
+    padding: 10px;
+  }
+
+  .footer {
+    padding: 30px 80px;
+  }
+
+  .trainer-modal__content {
+    max-width: 720px;
+  }
+}
